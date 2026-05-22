@@ -36,6 +36,7 @@ Di dalam file tersebut terdapat:
 5. Matplotlib menampilkan proses pengisian secara animasi.
 
 ## Warna yang Dipakai
+<img width="2878" height="1651" alt="image" src="https://github.com/user-attachments/assets/af3dc078-e36f-4a97-8560-e425bb71dbc0" />
 
 - Putih: area kosong
 - Abu-abu tua: batas atau rintangan

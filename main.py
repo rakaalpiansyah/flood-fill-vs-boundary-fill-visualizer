@@ -68,6 +68,11 @@ class AnimatedFilling:
                              yield_step: int = 15) -> Generator[np.ndarray, None, None]:
         img = image.copy()
         rows, cols = img.shape
+        if yield_step <= 0:
+            raise ValueError("yield_step harus positif")
+        if not (0 <= x < rows and 0 <= y < cols):
+            yield img
+            return
         if img[x, y] != old_color or img[x, y] == fill_color:
             yield img
             return
@@ -97,6 +102,11 @@ class AnimatedFilling:
                                 yield_step: int = 15) -> Generator[np.ndarray, None, None]:
         img = image.copy()
         rows, cols = img.shape
+        if yield_step <= 0:
+            raise ValueError("yield_step harus positif")
+        if not (0 <= x < rows and 0 <= y < cols):
+            yield img
+            return
         
         if img[x, y] == boundary_color or img[x, y] == fill_color:
             yield img
